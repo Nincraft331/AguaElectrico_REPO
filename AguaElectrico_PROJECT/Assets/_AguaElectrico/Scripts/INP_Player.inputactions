@@ -4,42 +4,22 @@
     "maps": [
         {
             "name": "Gameplay",
-            "id": "4bb96138-8c91-4b49-bc88-dace195d64aa",
+            "id": "f63b6bdf-0321-4791-a14f-30a570486a1f",
             "actions": [
                 {
                     "name": "Move",
                     "type": "Value",
-                    "id": "725a7afb-057a-4ea1-92d6-153146383fbd",
+                    "id": "ff2a8649-3159-4507-92b8-8f5f454eebc8",
                     "expectedControlType": "Vector2",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": true
-                },
-                {
-                    "name": "Cambio Character",
-                    "type": "Button",
-                    "id": "b48e2b92-9918-4ae8-81b1-0bbd874bfc78",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
                 }
             ],
             "bindings": [
                 {
                     "name": "",
-                    "id": "4b4f59ac-483d-466a-85da-2a9cd46af60f",
-                    "path": "<Gamepad>/dpad",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Move",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "c4576901-ee21-4dcc-af73-c06c9fb13442",
+                    "id": "3a6a77d5-3739-4d4b-8a3c-efc006f5e982",
                     "path": "<Gamepad>/leftStick",
                     "interactions": "",
                     "processors": "",
@@ -49,8 +29,19 @@
                     "isPartOfComposite": false
                 },
                 {
-                    "name": "WASD",
-                    "id": "ad4a1297-c48c-455f-b82b-3e96f15c35ba",
+                    "name": "",
+                    "id": "7ec8cc9b-35f2-4106-8a5d-f595207e08cf",
+                    "path": "<Gamepad>/dpad",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "2D Vector",
+                    "id": "9a8d2bd0-e4ff-46aa-981b-3e1fea9d06ec",
                     "path": "2DVector",
                     "interactions": "",
                     "processors": "",
@@ -61,7 +52,7 @@
                 },
                 {
                     "name": "up",
-                    "id": "5063f85a-8d58-47c8-a69c-ffaa99fa6a7b",
+                    "id": "f98f0edc-fa1b-4906-934a-a40af2fabe6d",
                     "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
@@ -72,7 +63,7 @@
                 },
                 {
                     "name": "down",
-                    "id": "f6e366e0-6d92-4ee4-9111-ed2d0dc83de2",
+                    "id": "0fd72e0e-9196-45e4-890e-2daafd14bd01",
                     "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
@@ -83,7 +74,7 @@
                 },
                 {
                     "name": "left",
-                    "id": "2e97307d-dd74-4ede-ab13-97e43733cda1",
+                    "id": "ce9482c8-0345-447d-8646-45bc8459ff7f",
                     "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
@@ -94,7 +85,7 @@
                 },
                 {
                     "name": "right",
-                    "id": "bc9bdb20-e680-432a-a9fe-81fd604dffa4",
+                    "id": "ad09648f-fc6b-414a-b505-6c1dc9a8b980",
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
@@ -102,28 +93,6 @@
                     "action": "Move",
                     "isComposite": false,
                     "isPartOfComposite": true
-                },
-                {
-                    "name": "",
-                    "id": "40313e51-8254-4a64-9b11-d4234d3452eb",
-                    "path": "<Keyboard>/e",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Cambio Character",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "76b5d4e6-db30-4201-a1a9-e7fcc3c1018a",
-                    "path": "<Keyboard>/q",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Cambio Character",
-                    "isComposite": false,
-                    "isPartOfComposite": false
                 }
             ]
         }
